@@ -1,0 +1,97 @@
+================================================================================
+TRUSTLINK/DIGIPAY DATA COMPARISON REPORT
+Generated: 2025-12-17 07:49:09
+================================================================================
+
+FILE INFORMATION
+----------------------------------------
+File 1: STPLINK_AGRI_ACC_20251215
+  Size: 51,721,769 bytes
+  Created: 2025-12-15 07:44:17
+  Modified: 2025-12-15 08:44:38
+  Rows: 893,921
+  Columns: 5
+  Encoding: ascii
+  Data Hash: e622cf083b0698ce
+
+File 2: STPLINK_AGRI_ACC_20251216
+  Size: 51,265,499 bytes
+  Created: 2025-12-16 07:49:39
+  Modified: 2025-12-16 07:49:40
+  Rows: 893,921
+  Columns: 5
+  Encoding: ascii
+  Data Hash: f402c56c73fc6244
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+OVERALL MATCH: 48.7%
+
+Matching Rows: 435,264
+Different Rows: 458,657
+
+
+Data Completeness: ✓ 100.0% vs ✓ 100.0%
+
+DATA QUALITY DETAILS:
+----------------------------------------
+
+SAMPLE DIFFERENCES (first 10):
+----------------------------------------
+Difference #1 (Row 2):
+  ACCOUNT_NAME:
+    First:  'AFC INSURANCE  USD TRANSITORY ACCOUNT'
+    Second: 'AFC INSURANCE USD TRANSITORY ACCOUNT'
+
+Difference #2 (Row 8):
+  ACCOUNT_NAME:
+    First:  'LUCKYMAN  PARADZAI TANYANYIWAIndividual Ordinary Current'
+    Second: 'LUCKYMAN PARADZAI TANYANYIWAIndividual Ordinary Current'
+
+Difference #3 (Row 46):
+  ACCOUNT_NAME:
+    First:  'GABRIEL NKOMO TA NATASHA G DEALERIndividual Ordinary Current'
+    Second: 'GABRIEL NKOMO -TA NATASHA G DEALERIndividual Ordinary Current'
+
+Difference #4 (Row 77):
+  ACCOUNT_NAME:
+    First:  'EDGAR MUZVIDZIWATA ROMA COLLEGEIndividual Ordinary Current'
+    Second: 'EDGAR MUZVIDZIWA-TA ROMA COLLEGEIndividual Ordinary Current'
+
+Difference #5 (Row 144):
+  ACCOUNT_NAME:
+    First:  'PHILEMON  RICHARD MAPAIKE MANYANGAPensioners Current'
+    Second: 'PHILEMON RICHARD MAPAIKE MANYANGAPensioners Current'
+
+Difference #6 (Row 187):
+  ACCOUNT_NAME:
+    First:  'ERIC  CHANDAENGERWA MASHANDAPensioners Current'
+    Second: 'ERIC CHANDAENGERWA MASHANDAPensioners Current'
+
+Difference #7 (Row 477):
+  ACCOUNT_NAME:
+    First:  'SIMON NDLOVU  Excess Current Account'
+    Second: 'SIMON NDLOVU Excess Current Account'
+
+Difference #8 (Row 484):
+  ACCOUNT_NAME:
+    First:  'NESIA NDLOVU  Pensioners Current'
+    Second: 'NESIA NDLOVU Pensioners Current'
+
+Difference #9 (Row 512):
+  ACCOUNT_NAME:
+    First:  'SITHEMBILE MOYO  Pensioners Current'
+    Second: 'SITHEMBILE MOYO Pensioners Current'
+
+Difference #10 (Row 544):
+  ACCOUNT_NAME:
+    First:  'FELLOWSHIP   MALAMBA SIBANDAPensioners Current'
+    Second: 'FELLOWSHIP MALAMBA SIBANDAPensioners Current'
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+✗ Files are substantially different. Do not use interchangeably.

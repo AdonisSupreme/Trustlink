@@ -1,0 +1,843 @@
+{
+  "metadata": {
+    "first": {
+      "file_path": "STPLINK_AGRI_ACC_20251219",
+      "file_size": 51742348,
+      "file_mtime": "2025-12-19 09:15:33",
+      "file_ctime": "2025-12-23 08:31:36",
+      "rows": 894390,
+      "columns": 5,
+      "total_cells": 4471950,
+      "null_count": "0",
+      "duplicate_rows": "0",
+      "data_hash": "7750ce7f5b085aac",
+      "column_names": [
+        "BRANCH_CODE",
+        "ACCOUNT_NUMBER",
+        "ACNTS_PROD_CODE",
+        "ACCOUNT_NAME",
+        "CURRENCY_CODE"
+      ],
+      "dtypes": {
+        "BRANCH_CODE": "int64",
+        "ACCOUNT_NUMBER": "object",
+        "ACNTS_PROD_CODE": "int64",
+        "ACCOUNT_NAME": "object",
+        "CURRENCY_CODE": "object"
+      },
+      "encoding": "ascii",
+      "encoding_confidence": 1.0
+    },
+    "second": {
+      "file_path": "STPLINK_AGRI_ACC_20251223",
+      "file_size": 51740234,
+      "file_mtime": "2025-12-23 09:52:01",
+      "file_ctime": "2025-12-23 08:31:36",
+      "rows": 894390,
+      "columns": 5,
+      "total_cells": 4471950,
+      "null_count": "0",
+      "duplicate_rows": "0",
+      "data_hash": "b0671f0546270563",
+      "column_names": [
+        "BRANCH_CODE",
+        "ACCOUNT_NUMBER",
+        "ACNTS_PROD_CODE",
+        "ACCOUNT_NAME",
+        "CURRENCY_CODE"
+      ],
+      "dtypes": {
+        "BRANCH_CODE": "int64",
+        "ACCOUNT_NUMBER": "object",
+        "ACNTS_PROD_CODE": "int64",
+        "ACCOUNT_NAME": "object",
+        "CURRENCY_CODE": "object"
+      },
+      "encoding": "ascii",
+      "encoding_confidence": 1.0
+    }
+  },
+  "schema_comparison": {
+    "column_count_match": true,
+    "row_count_match": true,
+    "column_names_match": true,
+    "column_order_match": true,
+    "dtype_differences": {},
+    "missing_columns": {},
+    "extra_columns": {},
+    "encoding_match": true,
+    "missing_in_second": [],
+    "missing_in_first": [],
+    "first_metadata": {
+      "file_path": "STPLINK_AGRI_ACC_20251219",
+      "file_size": 51742348,
+      "file_mtime": "2025-12-19 09:15:33",
+      "file_ctime": "2025-12-23 08:31:36",
+      "rows": 894390,
+      "columns": 5,
+      "total_cells": 4471950,
+      "null_count": "0",
+      "duplicate_rows": "0",
+      "data_hash": "7750ce7f5b085aac",
+      "column_names": [
+        "BRANCH_CODE",
+        "ACCOUNT_NUMBER",
+        "ACNTS_PROD_CODE",
+        "ACCOUNT_NAME",
+        "CURRENCY_CODE"
+      ],
+      "dtypes": {
+        "BRANCH_CODE": "int64",
+        "ACCOUNT_NUMBER": "object",
+        "ACNTS_PROD_CODE": "int64",
+        "ACCOUNT_NAME": "object",
+        "CURRENCY_CODE": "object"
+      },
+      "encoding": "ascii",
+      "encoding_confidence": 1.0
+    },
+    "second_metadata": {
+      "file_path": "STPLINK_AGRI_ACC_20251223",
+      "file_size": 51740234,
+      "file_mtime": "2025-12-23 09:52:01",
+      "file_ctime": "2025-12-23 08:31:36",
+      "rows": 894390,
+      "columns": 5,
+      "total_cells": 4471950,
+      "null_count": "0",
+      "duplicate_rows": "0",
+      "data_hash": "b0671f0546270563",
+      "column_names": [
+        "BRANCH_CODE",
+        "ACCOUNT_NUMBER",
+        "ACNTS_PROD_CODE",
+        "ACCOUNT_NAME",
+        "CURRENCY_CODE"
+      ],
+      "dtypes": {
+        "BRANCH_CODE": "int64",
+        "ACCOUNT_NUMBER": "object",
+        "ACNTS_PROD_CODE": "int64",
+        "ACCOUNT_NAME": "object",
+        "CURRENCY_CODE": "object"
+      },
+      "encoding": "ascii",
+      "encoding_confidence": 1.0
+    }
+  },
+  "data_comparison": {
+    "identical": false,
+    "matching_rows": 892505,
+    "different_rows": 1885,
+    "unique_to_first": 0,
+    "unique_to_second": 0,
+    "cell_by_cell_diff": {
+      "total_cells": 4471950,
+      "matching_cells": 7540,
+      "different_cells": 1885,
+      "null_differences": 0
+    },
+    "column_specific_diffs": {},
+    "sample_differences": [
+      {
+        "row_index": 481222,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "FAREWELL-FREDK  NDLOVU",
+            "second": "FAREWELLFREDK  NDLOVU",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "FARMER  MOYO",
+          "ACCOUNT_NUMBER": "700020010416089",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "FARMER  MOYO",
+          "ACCOUNT_NUMBER": "700020010416089",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 481796,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "MONSEUR-LEE EFFRADGE  MANGISI",
+            "second": "MONSEURLEE EFFRADGE  MANGISI",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "FELEX  SIZIBA",
+          "ACCOUNT_NUMBER": "700020010056369",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "FELEX  SIZIBA",
+          "ACCOUNT_NUMBER": "700020010056369",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 483401,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "DONNELL-HENRI  MURAMBADORO",
+            "second": "DONNELLHENRI  MURAMBADORO",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "DAVID  JACK",
+          "ACCOUNT_NUMBER": "700020010056123",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "DAVID  JACK",
+          "ACCOUNT_NUMBER": "700020010056123",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 484595,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "NETSAI NANCY  PASWI-DEWAH",
+            "second": "NETSAI NANCY  PASWIDEWAH",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "COLTER  DUBE",
+          "ACCOUNT_NUMBER": "700020010058498",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "COLTER  DUBE",
+          "ACCOUNT_NUMBER": "700020010058498",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 484658,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "LOVE-ME  CHITOKWANI",
+            "second": "LOVEME  CHITOKWANI",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "Faithy  Murambiwa",
+          "ACCOUNT_NUMBER": "700020010112435",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "Faithy  Murambiwa",
+          "ACCOUNT_NUMBER": "700020010112435",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 484716,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "MARY-YEUKAI  VUJAKA",
+            "second": "MARYYEUKAI  VUJAKA",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "LLOYD  SIMANGO",
+          "ACCOUNT_NUMBER": "700020010058594",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "LLOYD  SIMANGO",
+          "ACCOUNT_NUMBER": "700020010058594",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 485197,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "SIMBARASHE FITZ-COLLINS  MOTSI",
+            "second": "SIMBARASHE FITZCOLLINS  MOTSI",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "BERNARD  ZIREREZA",
+          "ACCOUNT_NUMBER": "700020010059598",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "BERNARD  ZIREREZA",
+          "ACCOUNT_NUMBER": "700020010059598",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 486999,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "SHARON-ROSE TENDAISHE  MAKONO",
+            "second": "SHARONROSE TENDAISHE  MAKONO",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "TATENDA WELLINGTON  KUDZOTSA",
+          "ACCOUNT_NUMBER": "700020010061383",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "TATENDA WELLINGTON  KUDZOTSA",
+          "ACCOUNT_NUMBER": "700020010061383",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 487003,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "O'BRIEN ISAAC  JIMU",
+            "second": "OBRIEN ISAAC  JIMU",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "TEERERAI  MOYO",
+          "ACCOUNT_NUMBER": "700020010068633",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "TEERERAI  MOYO",
+          "ACCOUNT_NUMBER": "700020010068633",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 487294,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "JULIEN DESSON ASHLEY  BISMARK-PETTIT",
+            "second": "JULIEN DESSON ASHLEY  BISMARKPETTIT",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "NATASHA  MABWE",
+          "ACCOUNT_NUMBER": "700020010061660",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "NATASHA  MABWE",
+          "ACCOUNT_NUMBER": "700020010061660",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 487652,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "SUE-ELLEN  BANDA",
+            "second": "SUEELLEN  BANDA",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "CHISARA  CHINGARAVA",
+          "ACCOUNT_NUMBER": "700020010062019",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "CHISARA  CHINGARAVA",
+          "ACCOUNT_NUMBER": "700020010062019",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 488247,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "MELINDA TONI-ANN  SHIRTO",
+            "second": "MELINDA TONIANN  SHIRTO",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "DIANA  MACHODO",
+          "ACCOUNT_NUMBER": "700020010062743",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "DIANA  MACHODO",
+          "ACCOUNT_NUMBER": "700020010062743",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 488689,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "JEFTA  TABUNGAIDZWA-MUSHANDU",
+            "second": "JEFTA  TABUNGAIDZWAMUSHANDU",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "GEORGE  MURONZA",
+          "ACCOUNT_NUMBER": "700020010063427",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "GEORGE  MURONZA",
+          "ACCOUNT_NUMBER": "700020010063427",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 489082,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "ABSOLOM (TWIN I)  JECHE",
+            "second": "ABSOLOM TWIN I  JECHE",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "PREVY  CHIDUMWA",
+          "ACCOUNT_NUMBER": "700020010064326",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "PREVY  CHIDUMWA",
+          "ACCOUNT_NUMBER": "700020010064326",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 489194,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "EVANGELISTA  MWALE-KAMTANDE",
+            "second": "EVANGELISTA  MWALEKAMTANDE",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "ARTWELL  MAPFUMO",
+          "ACCOUNT_NUMBER": "700020010403998",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "ARTWELL  MAPFUMO",
+          "ACCOUNT_NUMBER": "700020010403998",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 489278,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "INNOCENT  NDEMO-CHITOFU",
+            "second": "INNOCENT  NDEMOCHITOFU",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "GERISON  TSVARAYI",
+          "ACCOUNT_NUMBER": "700020010065007",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "GERISON  TSVARAYI",
+          "ACCOUNT_NUMBER": "700020010065007",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 489284,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "JEMIAS  CHINYAN'ANYA",
+            "second": "JEMIAS  CHINYANANYA",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "MARIA  MATIZHA",
+          "ACCOUNT_NUMBER": "700020010071688",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "MARIA  MATIZHA",
+          "ACCOUNT_NUMBER": "700020010071688",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 489983,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "OBERT  SIMON-SMOKE",
+            "second": "OBERT  SIMONSMOKE",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "JOHANESS  BWANYA",
+          "ACCOUNT_NUMBER": "700020010066444",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "JOHANESS  BWANYA",
+          "ACCOUNT_NUMBER": "700020010066444",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 490886,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "MKETHI NGULUBE  ABU-BASUTU",
+            "second": "MKETHI NGULUBE  ABUBASUTU",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "EXSON TAWANDA  ZVAVASHE",
+          "ACCOUNT_NUMBER": "700020010068409",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "EXSON TAWANDA  ZVAVASHE",
+          "ACCOUNT_NUMBER": "700020010068409",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      },
+      {
+        "row_index": 493300,
+        "differences": {
+          "ACCOUNT_NAME": {
+            "first": "DELLA- ELSIE  CHABATA TAPERA",
+            "second": "DELLA ELSIE  CHABATA TAPERA",
+            "type": "value_mismatch",
+            "note": "Account name differs"
+          }
+        },
+        "first_sample": {
+          "ACCOUNT_NAME": "FERICA  ETAMU",
+          "ACCOUNT_NUMBER": "700020010073572",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        },
+        "second_sample": {
+          "ACCOUNT_NAME": "FERICA  ETAMU",
+          "ACCOUNT_NUMBER": "700020010073572",
+          "ACNTS_PROD_CODE": "150",
+          "BRANCH_CODE": "1000",
+          "CURRENCY_CODE": "USD"
+        }
+      }
+    ],
+    "currency_distribution": {
+      "first": {
+        "USD": 448480,
+        "ZWG": 444764,
+        "ZAR": 1107,
+        "BWP": 14,
+        "EUR": 13,
+        "GBP": 10,
+        "AUD": 1,
+        "CNY": 1
+      },
+      "second": {
+        "USD": 448480,
+        "ZWG": 444764,
+        "ZAR": 1107,
+        "BWP": 14,
+        "EUR": 13,
+        "GBP": 10,
+        "AUD": 1,
+        "CNY": 1
+      }
+    },
+    "product_code_distribution": {
+      "first": {
+        "150": 222250,
+        "151": 216816,
+        "110": 201738,
+        "111": 176065,
+        "120": 34544,
+        "121": 21381,
+        "130": 11307,
+        "140": 5240,
+        "131": 3416,
+        "4011": 495,
+        "141": 380,
+        "4003": 168,
+        "4014": 151,
+        "6611": 110,
+        "4010": 67,
+        "4001": 63,
+        "4000": 58,
+        "4015": 40,
+        "4004": 22,
+        "161": 18,
+        "4018": 14,
+        "4002": 12,
+        "4017": 9,
+        "5101": 6,
+        "4016": 5,
+        "160": 4,
+        "4007": 2,
+        "4009": 2,
+        "6610": 2,
+        "4012": 2,
+        "4019": 2,
+        "4008": 1
+      },
+      "second": {
+        "150": 222250,
+        "151": 216816,
+        "110": 201738,
+        "111": 176065,
+        "120": 34544,
+        "121": 21381,
+        "130": 11307,
+        "140": 5240,
+        "131": 3416,
+        "4011": 495,
+        "141": 380,
+        "4003": 168,
+        "4014": 151,
+        "6611": 110,
+        "4010": 67,
+        "4001": 63,
+        "4000": 58,
+        "4015": 40,
+        "4004": 22,
+        "161": 18,
+        "4018": 14,
+        "4002": 12,
+        "4017": 9,
+        "5101": 6,
+        "4016": 5,
+        "160": 4,
+        "4007": 2,
+        "4009": 2,
+        "6610": 2,
+        "4012": 2,
+        "4019": 2,
+        "4008": 1
+      }
+    }
+  },
+  "quality_comparison": {
+    "completeness": {
+      "CURRENCY_CODE": {
+        "first": 1.0,
+        "second": 1.0,
+        "null_count_first": 0,
+        "null_count_second": 0
+      },
+      "BRANCH_CODE": {
+        "first": 1.0,
+        "second": 1.0,
+        "null_count_first": 0,
+        "null_count_second": 0
+      },
+      "ACCOUNT_NAME": {
+        "first": 1.0,
+        "second": 1.0,
+        "null_count_first": 0,
+        "null_count_second": 0
+      },
+      "ACCOUNT_NUMBER": {
+        "first": 1.0,
+        "second": 1.0,
+        "null_count_first": 0,
+        "null_count_second": 0
+      },
+      "ACNTS_PROD_CODE": {
+        "first": 1.0,
+        "second": 1.0,
+        "null_count_first": 0,
+        "null_count_second": 0
+      }
+    },
+    "uniqueness": {
+      "CURRENCY_CODE": {
+        "first": 8.944643835463277e-06,
+        "second": 8.944643835463277e-06,
+        "unique_count_first": 8,
+        "unique_count_second": 8
+      },
+      "BRANCH_CODE": {
+        "first": 6.261250684824293e-05,
+        "second": 6.261250684824293e-05,
+        "unique_count_first": 56,
+        "unique_count_second": 56
+      },
+      "ACCOUNT_NAME": {
+        "first": 0.7383490423640694,
+        "second": 0.7383412158007133,
+        "unique_count_first": 660372,
+        "unique_count_second": 660365
+      },
+      "ACCOUNT_NUMBER": {
+        "first": 1.0,
+        "second": 1.0,
+        "unique_count_first": 894390,
+        "unique_count_second": 894390
+      },
+      "ACNTS_PROD_CODE": {
+        "first": 3.577857534185311e-05,
+        "second": 3.577857534185311e-05,
+        "unique_count_first": 32,
+        "unique_count_second": 32
+      }
+    },
+    "validity": {},
+    "consistency": {},
+    "overall": {
+      "first": {
+        "completeness": 1.0,
+        "uniqueness": 0.34769127561801894
+      },
+      "second": {
+        "completeness": 1.0,
+        "uniqueness": 0.34768971030534773
+      }
+    },
+    "trustlink_specific": {
+      "account_number_format": {
+        "first_valid": {
+          "valid": 894390,
+          "invalid": 0,
+          "percent_valid": 100.0
+        },
+        "second_valid": {
+          "valid": 894390,
+          "invalid": 0,
+          "percent_valid": 100.0
+        }
+      }
+    }
+  },
+  "timing": {
+    "loading": "0:00:07.683059",
+    "schema_comparison": "0:00:00.111308",
+    "data_comparison": "0:00:27.315982",
+    "quality_assessment": "0:00:01.375649",
+    "total": "0:00:36.495894"
+  },
+  "comparison_timestamp": "2025-12-23T10:01:58.762247",
+  "pipeline_version": "Trustlink Comparator v2.0",
+  "parameters": {
+    "file1": "STPLINK_AGRI_ACC_20251219",
+    "file2": "STPLINK_AGRI_ACC_20251223",
+    "report_name": null,
+    "verbose": true
+  }
+}

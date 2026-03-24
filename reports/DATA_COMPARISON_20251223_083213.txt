@@ -1,0 +1,97 @@
+================================================================================
+TRUSTLINK/DIGIPAY DATA COMPARISON REPORT
+Generated: 2025-12-23 08:35:48
+================================================================================
+
+FILE INFORMATION
+----------------------------------------
+File 1: STPLINK_AGRI_ACC_20251219
+  Size: 51,742,348 bytes
+  Created: 2025-12-23 08:31:36
+  Modified: 2025-12-19 09:15:33
+  Rows: 894,390
+  Columns: 5
+  Encoding: ascii
+  Data Hash: 7750ce7f5b085aac
+
+File 2: STPLINK_AGRI_ACC_20251223
+  Size: 51,744,415 bytes
+  Created: 2025-12-23 08:31:36
+  Modified: 2025-12-23 08:30:42
+  Rows: 894,390
+  Columns: 5
+  Encoding: ascii
+  Data Hash: 63e75aa896cc8462
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+OVERALL MATCH: 99.8%
+
+Matching Rows: 892,282
+Different Rows: 2,108
+
+
+Data Completeness: ✓ 100.0% vs ✓ 100.0%
+
+DATA QUALITY DETAILS:
+----------------------------------------
+
+SAMPLE DIFFERENCES (first 10):
+----------------------------------------
+Difference #1 (Row 46):
+  ACCOUNT_NAME:
+    First:  'GABRIEL NKOMO TA NATASHA G DEALERIndividual Ordinary Current'
+    Second: 'GABRIEL NKOMO -TA NATASHA G DEALERIndividual Ordinary Current'
+
+Difference #2 (Row 77):
+  ACCOUNT_NAME:
+    First:  'EDGAR MUZVIDZIWATA ROMA COLLEGEIndividual Ordinary Current'
+    Second: 'EDGAR MUZVIDZIWA-TA ROMA COLLEGEIndividual Ordinary Current'
+
+Difference #3 (Row 1612):
+  ACCOUNT_NAME:
+    First:  'LOT SANANGURAITA TANAKA FARMPensioners Current'
+    Second: 'LOT SANANGURAI-TA TANAKA FARMPensioners Current'
+
+Difference #4 (Row 2027):
+  ACCOUNT_NAME:
+    First:  'CHRISTOPHER MAGWAZA TA  PLOT 72 Excess Current Account'
+    Second: 'CHRISTOPHER MAGWAZA -TA  PLOT 72 Excess Current Account'
+
+Difference #5 (Row 2641):
+  ACCOUNT_NAME:
+    First:  'PETER MASANGATA GOODHOPE FARMExcess Current Account'
+    Second: 'PETER MASANGA-TA GOODHOPE FARMExcess Current Account'
+
+Difference #6 (Row 3051):
+  ACCOUNT_NAME:
+    First:  'TERA GUMBOMBERIPensioners Current'
+    Second: 'TERA GUMBO-MBERIPensioners Current'
+
+Difference #7 (Row 3190):
+  ACCOUNT_NAME:
+    First:  'MANARAYI WILLARD PFUTEPensioners Current'
+    Second: 'MAN'ARAYI WILLARD PFUTEPensioners Current'
+
+Difference #8 (Row 5141):
+  ACCOUNT_NAME:
+    First:  'NYARAI GODS PROMISE DUBEAccess Current Account'
+    Second: 'NYARAI GOD'S PROMISE DUBEAccess Current Account'
+
+Difference #9 (Row 5478):
+  ACCOUNT_NAME:
+    First:  'DENZELWASHINGTON MAKINAAccess Current Account'
+    Second: 'DENZEL-WASHINGTON MAKINAAccess Current Account'
+
+Difference #10 (Row 5592):
+  ACCOUNT_NAME:
+    First:  'GODLOVE NCUBEAccess Current Account'
+    Second: 'GOD-LOVE NCUBEAccess Current Account'
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+✓ Files are nearly identical. Minor differences may be acceptable.

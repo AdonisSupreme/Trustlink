@@ -1,0 +1,97 @@
+================================================================================
+TRUSTLINK/DIGIPAY DATA COMPARISON REPORT
+Generated: 2025-12-23 10:01:58
+================================================================================
+
+FILE INFORMATION
+----------------------------------------
+File 1: STPLINK_AGRI_ACC_20251219
+  Size: 51,742,348 bytes
+  Created: 2025-12-23 08:31:36
+  Modified: 2025-12-19 09:15:33
+  Rows: 894,390
+  Columns: 5
+  Encoding: ascii
+  Data Hash: 7750ce7f5b085aac
+
+File 2: STPLINK_AGRI_ACC_20251223
+  Size: 51,740,234 bytes
+  Created: 2025-12-23 08:31:36
+  Modified: 2025-12-23 09:52:01
+  Rows: 894,390
+  Columns: 5
+  Encoding: ascii
+  Data Hash: b0671f0546270563
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+OVERALL MATCH: 99.8%
+
+Matching Rows: 892,505
+Different Rows: 1,885
+
+
+Data Completeness: ✓ 100.0% vs ✓ 100.0%
+
+DATA QUALITY DETAILS:
+----------------------------------------
+
+SAMPLE DIFFERENCES (first 10):
+----------------------------------------
+Difference #1 (Row 481222):
+  ACCOUNT_NAME:
+    First:  'FAREWELL-FREDK  NDLOVU'
+    Second: 'FAREWELLFREDK  NDLOVU'
+
+Difference #2 (Row 481796):
+  ACCOUNT_NAME:
+    First:  'MONSEUR-LEE EFFRADGE  MANGISI'
+    Second: 'MONSEURLEE EFFRADGE  MANGISI'
+
+Difference #3 (Row 483401):
+  ACCOUNT_NAME:
+    First:  'DONNELL-HENRI  MURAMBADORO'
+    Second: 'DONNELLHENRI  MURAMBADORO'
+
+Difference #4 (Row 484595):
+  ACCOUNT_NAME:
+    First:  'NETSAI NANCY  PASWI-DEWAH'
+    Second: 'NETSAI NANCY  PASWIDEWAH'
+
+Difference #5 (Row 484658):
+  ACCOUNT_NAME:
+    First:  'LOVE-ME  CHITOKWANI'
+    Second: 'LOVEME  CHITOKWANI'
+
+Difference #6 (Row 484716):
+  ACCOUNT_NAME:
+    First:  'MARY-YEUKAI  VUJAKA'
+    Second: 'MARYYEUKAI  VUJAKA'
+
+Difference #7 (Row 485197):
+  ACCOUNT_NAME:
+    First:  'SIMBARASHE FITZ-COLLINS  MOTSI'
+    Second: 'SIMBARASHE FITZCOLLINS  MOTSI'
+
+Difference #8 (Row 486999):
+  ACCOUNT_NAME:
+    First:  'SHARON-ROSE TENDAISHE  MAKONO'
+    Second: 'SHARONROSE TENDAISHE  MAKONO'
+
+Difference #9 (Row 487003):
+  ACCOUNT_NAME:
+    First:  'O'BRIEN ISAAC  JIMU'
+    Second: 'OBRIEN ISAAC  JIMU'
+
+Difference #10 (Row 487294):
+  ACCOUNT_NAME:
+    First:  'JULIEN DESSON ASHLEY  BISMARK-PETTIT'
+    Second: 'JULIEN DESSON ASHLEY  BISMARKPETTIT'
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+✓ Files are nearly identical. Minor differences may be acceptable.
